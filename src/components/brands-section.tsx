@@ -5,7 +5,7 @@ import Image from "next/image";
 import { motion } from "motion/react";
 import { reveal } from "./anim";
 import { Icon } from "./icon";
-import { SALES_SERVICE, brands } from "./data";
+import { SALES_SERVICE, brands, salesPrices } from "./data";
 import { useService } from "./service-context";
 
 export function BrandsSection() {
@@ -20,6 +20,7 @@ export function BrandsSection() {
       <div className="brand-sales">
         <div className="brand-sales-top"><span className="brand-sales-icon"><Icon name="snow" size={22}/></span><div><small>เครื่องปรับอากาศสำหรับบ้านคุณ</small><h3>{SALES_SERVICE}</h3></div></div>
         <p>ช่วยเลือกเครื่องและวางแผนการติดตั้งให้เข้ากับขนาดห้องและการใช้งาน</p>
+        <div className="brand-prices">{salesPrices.map((p) => <div key={p.label}><small>{p.label}</small><span>เริ่มต้น <strong>{p.price}</strong> บาท</span></div>)}</div>
         <a href="#contact" onClick={() => setService(SALES_SERVICE)}>ปรึกษาเรื่องเลือกแอร์ <Icon name="arrow" size={16}/></a>
       </div>
       <div className="brand-logos">

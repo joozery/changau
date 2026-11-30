@@ -87,12 +87,8 @@ h2 em{font-style:normal;color:#2b86b7}
 .service-icon{position:absolute;left:14px;top:-21px;z-index:2;width:42px;height:42px;background:#117bb7;border:3px solid #fff;border-radius:12px;color:#fff;display:grid;place-items:center}
 .service-number{position:absolute;top:12px;right:12px;z-index:2;font:700 10px Manrope,sans-serif;color:#0b3552;background:#ffffffd9;backdrop-filter:blur(4px);padding:4px 9px;border-radius:100px;letter-spacing:.1em}
 .service-image-note{position:absolute;top:12px;left:12px;z-index:2;color:#225673;background:#ffffffd9;backdrop-filter:blur(4px);padding:4px 8px;border-radius:100px;font-size:10px;font-weight:600}
-.service-body{position:relative;display:flex;flex-direction:column;flex:1;padding:22px 14px 11px}
 .service-card h3{font-size:17px;letter-spacing:-.035em;margin:0 0 6px}
 .service-card p{color:#758999;font-size:12.5px;line-height:1.6;margin:0 0 10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.service-link{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #e6eff2;padding-top:9px;margin-top:auto;color:#247eaf;font-size:12px;font-weight:700}
-.service-link>span{display:grid;place-items:center;transition:transform .2s}
-.service-card:hover .service-link>span{transform:translateX(3px)}
 .text-link{display:inline-flex;align-items:center;gap:12px;color:#187caf;font-size:14px;font-weight:700;border-bottom:1px solid #6ab9d7;padding-bottom:5px}
 .contact-section{padding:64px 0;background-color:#0c3655;background-image:linear-gradient(90deg,#082b49dd 0%,#0a3354b8 48%,#092d4a8c 100%),url("/contact-home.png");background-size:cover;background-position:center center;color:#fff}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}
@@ -376,3 +372,99 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .service-card{animation:serviceCardIn .5s ease-out backwards}
 .service-card:nth-child(2){animation-delay:.08s}.service-card:nth-child(3){animation-delay:.16s}.service-card:nth-child(4){animation-delay:.24s}
 @media(prefers-reduced-motion:reduce){.service-card{animation:none}}
+
+/* โลโก้ใหม่ใน navbar */
+.logo-wordmark{display:block;height:34px;width:auto}
+@media(max-width:800px){.logo-wordmark{height:30px}}
+@media(max-width:540px){.logo-wordmark{height:27px}}
+.brand-prices{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}
+.brand-prices>div{padding:8px 10px;border-radius:10px;background:#ffffff1c}
+.brand-prices small{display:block;font-size:10px;font-weight:700;letter-spacing:.06em;color:#a3deeb}
+.brand-prices span{font-size:11.5px;color:#d3e7ee}
+.brand-prices strong{font-size:18px;letter-spacing:-.03em;color:#fff}
+.footer-logo.logo-wordmark{height:40px;border-radius:0}
+@media(max-width:540px){.footer-logo.logo-wordmark{height:34px}}
+
+.service-brands{display:flex;align-items:center;gap:8px;margin-top:2px;padding-top:8px;border-top:1px dashed #cde3ec}
+.service-brands small{font-size:11px;color:#6f8a9a}
+.brand-chip{display:inline-flex;align-items:center;justify-content:center;height:28px;padding:0 10px;border-radius:8px;background:#fff;border:1px solid #d9e8ee}
+.brand-chip.dark{background:#1b2a38;border-color:#1b2a38}
+.brand-chip img{height:16px;width:auto;max-width:70px;object-fit:contain}
+
+/* การ์ดบริการ v2: ชื่ออยู่บนรูป ราคา+ปุ่มอยู่ท้ายการ์ด */
+.service-card{border-radius:16px;box-shadow:0 6px 18px #173d5409}
+.service-media{aspect-ratio:2/1}
+.service-media:after{height:70%;background:linear-gradient(0deg,#0b2944e6 0%,#0b294470 45%,transparent)}
+.service-title{position:absolute;z-index:2;left:14px;right:14px;bottom:12px;display:flex;align-items:center;gap:10px;color:#fff}
+.service-title h3{margin:0;color:#fff;font-size:18px;letter-spacing:-.035em;text-shadow:0 1px 8px #0b294466}
+.service-icon{position:static;flex:none;width:36px;height:36px;border:0;border-radius:10px;background:#ffffff2e;backdrop-filter:blur(6px);box-shadow:inset 0 0 0 1px #ffffff45;color:#fff;display:grid;place-items:center}
+.service-body{display:flex;flex-direction:column;flex:1;gap:10px;padding:12px 14px 14px}
+.service-body p{margin:0;color:#758999;font-size:12.5px;line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.service-foot{margin-top:auto;display:flex;flex-direction:column;gap:10px}
+.service-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 6px;padding:8px 10px;border-radius:10px;background:#eef8fb}
+.service-price small{font-size:11px;color:#6f8a9a}
+.service-price strong{font-size:20px;line-height:1;letter-spacing:-.03em;color:#117bb7}
+.service-price em{margin-left:auto;font-style:normal;font-size:10.5px;font-weight:600;color:#8a6d1f;background:#fff4d6;border-radius:100px;padding:2px 8px}
+.service-price.multi{flex-direction:column;align-items:stretch;gap:6px}
+.service-price .price-row{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 8px}
+.service-price .price-label{flex:1 1 100%;font-size:12px;font-weight:700;color:#35566c}
+.service-price .price-value{display:inline-flex;align-items:baseline;gap:5px}
+.service-price .price-row em{margin-left:0}
+.service-cta{display:flex;align-items:center;justify-content:center;gap:8px;padding:9px 12px;border-radius:10px;background:#117bb7;color:#fff;font-size:12.5px;font-weight:700;transition:background .2s}
+.service-cta svg{transition:transform .2s}
+.service-card:hover .service-cta{background:#0a638e}
+.service-card:hover .service-cta svg{transform:translateX(3px)}
+
+/* ให้การ์ดสูงตามเนื้อหาจริง ไม่ยืดตามใบที่ยาวที่สุด + ย่อกล่องราคาหลายรายการ */
+.service-grid{align-items:flex-start}
+.service-price.multi{gap:8px}
+.service-price.multi .price-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:3px 8px}
+.service-price.multi .price-label{grid-column:1;flex:none;font-size:12px}
+.service-price.multi .price-row em{grid-column:1;justify-self:start}
+.service-price.multi .price-value{grid-column:2;grid-row:1/3;align-self:center;justify-self:end}
+.service-price.multi .price-row:not(:has(em)) .price-value{grid-row:1}
+.service-price.multi .service-brands{margin-top:0;padding-top:7px}
+.brand-chip{height:24px;padding:0 8px}
+.brand-chip img{height:13px}
+.service-price:not(.multi){min-height:38px;align-items:center}
+
+/* คำถามที่พบบ่อย */
+.faq-section{background:#fff;padding:44px 0 48px}
+.faq-section .section-heading{align-items:center;gap:32px;margin-bottom:20px}
+.faq-section h2{font-size:clamp(25px,2.5vw,32px);line-height:1.3;letter-spacing:-.045em;margin-top:8px}
+.faq-section .section-heading>p{max-width:400px;font-size:13.5px;line-height:1.7;margin:0 0 0 auto}
+.faq-list{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 14px;align-items:start}
+.faq-item{border:1px solid #e0ecf0;border-radius:12px;background:#f7fbfc;transition:background .2s,border-color .2s}
+.faq-item[open]{background:#fff;border-color:#b6dbe9;box-shadow:0 8px 20px #173d5410}
+.faq-item summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 16px;cursor:pointer;list-style:none;font-size:14px;font-weight:700;color:var(--navy)}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary i{flex:none;position:relative;width:22px;height:22px;border-radius:50%;background:#e1f1f8}
+.faq-item summary i:before,.faq-item summary i:after{content:"";position:absolute;left:50%;top:50%;width:10px;height:2px;background:#1b7db0;border-radius:2px;transform:translate(-50%,-50%);transition:transform .2s}
+.faq-item summary i:after{transform:translate(-50%,-50%) rotate(90deg)}
+.faq-item[open] summary i:after{transform:translate(-50%,-50%) rotate(0)}
+.faq-item p{margin:0;padding:0 16px 14px;font-size:13px;line-height:1.75;color:#6a7f8d}
+.footer-area{display:flex;align-items:center;gap:8px;width:fit-content;margin:0 0 12px;font-size:13px;color:#6c8293}
+.footer-area svg{color:#117bb7}
+@media(max-width:800px){.faq-section{padding:40px 0}.faq-list{grid-template-columns:1fr}.faq-section .section-heading>p{margin:10px 0 0}}
+
+/* กล่องราคาแบบเดียวกันทุกการ์ด (ยึดสไตล์การ์ดกล้องวงจรปิด) */
+.service-price.multi{gap:0;padding:0;background:linear-gradient(180deg,#f2fafd,#e8f5fa);border:1px solid #d3e8f1;border-radius:12px;overflow:hidden}
+.service-price .price-head{display:block;padding:7px 12px;font:800 10px Manrope,sans-serif;letter-spacing:.12em;color:#4d86a3;background:#ffffff80;border-bottom:1px solid #d3e8f1}
+.service-price.multi .price-row{padding:9px 12px;gap:3px 10px}
+.service-price.multi .price-row+.price-row{border-top:1px dashed #cfe3ec}
+.service-price.multi .price-label{font-size:12.5px;font-weight:700;color:#2f5168}
+.service-price.multi .price-value strong{font-size:21px}
+.service-price.multi .price-value strong.muted{font-size:14px;color:#5b7a8c;letter-spacing:-.01em}
+.service-price.multi .price-row em{font-size:10.5px}
+.service-price.multi .price-row em.soft{color:#6b8798;background:#ffffffb3;border:1px solid #d9e9f0}
+.service-price.multi .service-brands{margin:0;padding:8px 12px;border-top:1px dashed #cfe3ec;background:#ffffff59}
+.service-price:not(.multi){min-height:0}
+
+/* การ์ดบริการสูงเท่ากัน: กล่องราคายืดเต็มพื้นที่ที่เหลือ ไม่ปล่อยช่องว่างเหนือกล่อง */
+.service-grid{align-items:stretch}
+.service-body p{min-height:3.2em}
+.service-foot{flex:1}
+.service-price.multi{flex:1;display:flex;flex-direction:column}
+.service-price.multi .price-row{flex:1;align-content:center}
+.service-price .price-foot{display:flex;align-items:center;gap:6px;padding:8px 12px;border-top:1px dashed #cfe3ec;background:#ffffff59;font-size:11px;color:#6b8798}
+.service-price .price-foot svg{flex:none;color:#2f9bc4}

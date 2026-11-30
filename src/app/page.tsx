@@ -1,5 +1,6 @@
 import { BrandsSection } from "@/components/brands-section";
 import { ContactSection } from "@/components/contact-section";
+import { FaqSection } from "@/components/faq-section";
 import { FloatingSocial } from "@/components/floating-social";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
@@ -25,6 +26,7 @@ export default function Home() {
       <PortfolioSection />
       <WhySection />
       <StepsSection />
+      <FaqSection />
       <ContactSection />
     </main>
     <Footer />

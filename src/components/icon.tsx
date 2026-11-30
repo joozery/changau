@@ -1,4 +1,4 @@
-export type IconName = "snow" | "arrow" | "spark" | "tool" | "wind" | "shield" | "check" | "clock" | "pin" | "menu" | "copy" | "close" | "image" | "phone";
+export type IconName = "snow" | "arrow" | "spark" | "tool" | "wind" | "shield" | "check" | "clock" | "pin" | "menu" | "copy" | "close" | "image" | "phone" | "camera";
 
 const paths: Record<IconName, React.ReactNode> = {
   snow: <><path d="M12 2v20M4.93 4.93l14.14 14.14M2 12h20M4.93 19.07 19.07 4.93"/><path d="m9 4 3 3 3-3M9 20l3-3 3 3M4 9l3 3-3 3M20 9l-3 3 3 3"/></>,
@@ -12,6 +12,7 @@ const paths: Record<IconName, React.ReactNode> = {
   pin: <><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></>,
   menu: <path d="M4 7h16M4 12h16M4 17h16"/>,
   copy: <><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></>,
+  camera: <path d="M3 8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1.5l5-2.5v10l-5-2.5V16a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8Z"/>,
   close: <path d="M5 5 19 19M19 5 5 19"/>,
   phone: <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/>,
   image: <><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="m21 16-5-5-9 9"/></>,

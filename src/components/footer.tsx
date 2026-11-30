@@ -13,9 +13,10 @@ export function Footer() {
   return <footer className="footer">
     <motion.div className="container footer-main" {...reveal(0, 14)}>
       <div className="footer-about">
-        <Logo className="footer-logo" />
+        <Logo variant="wordmark" className="footer-logo" />
         <p>เรื่องแอร์ที่บ้าน ให้ช่างอู๋ดูแล<br/>เพื่อทุกวันที่เย็นสบายของคุณ</p>
         {PHONE && <a className="footer-phone" href={"tel:" + PHONE}><Icon name="phone" size={18}/> โทร {PHONE_DISPLAY}</a>}
+        <span className="footer-area"><Icon name="pin" size={16}/> ให้บริการสงขลาและภาคใต้</span>
         <a className="footer-inline-link" href="#contact">เล่าอาการแอร์ให้เราฟัง <Icon name="arrow" size={17}/></a>
       </div>
       <div className="footer-column">
