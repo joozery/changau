@@ -2,6 +2,7 @@
 
 import { motion } from "motion/react";
 import { reveal } from "./anim";
+import { SITE } from "@/lib/site";
 import { Icon } from "./icon";
 import { Logo } from "./logo";
 import { SALES_SERVICE, services } from "./data";
@@ -16,7 +17,7 @@ export function Footer() {
         <Logo variant="wordmark" className="footer-logo" />
         <p>เรื่องแอร์ที่บ้าน ให้ช่างอู๋ดูแล<br/>เพื่อทุกวันที่เย็นสบายของคุณ</p>
         {PHONE && <a className="footer-phone" href={"tel:" + PHONE}><Icon name="phone" size={18}/> โทร {PHONE_DISPLAY}</a>}
-        <span className="footer-area"><Icon name="pin" size={16}/> ให้บริการสงขลาและภาคใต้</span>
+        <span className="footer-area"><Icon name="pin" size={16}/> ให้บริการ{SITE.areaShort}</span>
         <a className="footer-inline-link" href="#contact">เล่าอาการแอร์ให้เราฟัง <Icon name="arrow" size={17}/></a>
       </div>
       <div className="footer-column">

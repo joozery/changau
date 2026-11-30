@@ -17,6 +17,8 @@ export const SITE = {
   /** พื้นที่ให้บริการหลัก */
   province: "สงขลา",
   region: "ภาคใต้",
-  areaText: "จังหวัดสงขลาและพื้นที่ภาคใต้",
+  cities: ["หาดใหญ่", "สงขลา"],
+  areaShort: "หาดใหญ่ สงขลา และภาคใต้",
+  areaText: "หาดใหญ่ จังหวัดสงขลา และพื้นที่ภาคใต้",
   sameAs: socials.map((s) => s.href).filter(Boolean),
 };

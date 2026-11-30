@@ -34,6 +34,7 @@ export function buildSchema() {
         priceRange: "฿500 - ฿15,500+",
         address: { "@type": "PostalAddress", addressRegion: SITE.province, addressCountry: "TH" },
         areaServed: [
+          ...SITE.cities.map((c) => ({ "@type": "City", name: c })),
           { "@type": "AdministrativeArea", name: `จังหวัด${SITE.province}` },
           { "@type": "AdministrativeArea", name: `${SITE.region} ประเทศไทย` },
         ],

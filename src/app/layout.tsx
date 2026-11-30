@@ -5,8 +5,8 @@ import { SITE, SITE_URL } from "@/lib/site";
 import { services } from "@/components/data";
 
 const price = (t: string) => services.find((s) => s.title === t)?.price;
-const title = `${SITE.name} ${SITE.province} | ล้างแอร์ ซ่อมแอร์ ติดตั้งแอร์ ย้ายแอร์`;
-const description = `ช่างแอร์${SITE.province}และ${SITE.region} ล้างแอร์เริ่ม ${price("ล้างแอร์")} บาท ติดตั้งแอร์เริ่ม ${price("ติดตั้งแอร์")} บาท ย้ายแอร์ ซ่อมแอร์ จำหน่ายแอร์ใหม่-มือสอง และติดตั้งกล้องวงจรปิด โทร ${SITE.phoneDisplay}`;
+const title = `${SITE.name} หาดใหญ่ ${SITE.province} | ล้างแอร์ ซ่อมแอร์ ติดตั้งแอร์ ย้ายแอร์`;
+const description = `ช่างแอร์หาดใหญ่ ${SITE.province} และ${SITE.region} ล้างแอร์เริ่ม ${price("ล้างแอร์")} บาท ติดตั้งแอร์เริ่ม ${price("ติดตั้งแอร์")} บาท ย้ายแอร์ ซ่อมแอร์ จำหน่ายแอร์ใหม่-มือสอง และติดตั้งกล้องวงจรปิด โทร ${SITE.phoneDisplay}`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -16,7 +16,8 @@ export const metadata: Metadata = {
   keywords: [
     "ช่างแอร์สงขลา", "ล้างแอร์สงขลา", "ซ่อมแอร์สงขลา", "ติดตั้งแอร์สงขลา", "ย้ายแอร์สงขลา",
     "จำหน่ายแอร์สงขลา", "แอร์มือสองสงขลา", "กล้องวงจรปิดสงขลา", "ช่างแอร์ภาคใต้",
-    "ล้างแอร์หาดใหญ่", "ซ่อมแอร์หาดใหญ่", "ติดตั้งแอร์หาดใหญ่", "ช่างแอร์หาดใหญ่",
+    "ช่างแอร์หาดใหญ่", "ล้างแอร์หาดใหญ่", "ซ่อมแอร์หาดใหญ่", "ติดตั้งแอร์หาดใหญ่", "ย้ายแอร์หาดใหญ่",
+    "จำหน่ายแอร์หาดใหญ่", "แอร์มือสองหาดใหญ่", "กล้องวงจรปิดหาดใหญ่", "ช่างแอร์หาดใหญ่ สงขลา",
     "องศา", "ช่างอู๋ เซอร์วิสแอร์บ้าน",
   ],
   authors: [{ name: SITE.name }],
@@ -27,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: { type: "website", locale: "th_TH", url: "/", siteName: SITE.name, title, description },
   twitter: { card: "summary_large_image", title, description },
   // สัญญาณพื้นที่ (Local SEO) — สงขลา ประเทศไทย
-  other: { "geo.region": "TH-90", "geo.placename": "สงขลา", "geo.country": "TH" },
+  other: { "geo.region": "TH-90", "geo.placename": "หาดใหญ่, สงขลา", "geo.country": "TH" },
 };
 
 export const viewport: Viewport = { themeColor: "#117bb7", width: "device-width", initialScale: 1 };
