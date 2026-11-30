@@ -6,6 +6,7 @@
 export const socials = [
   { name: "LINE", label: "แอดไลน์", logo: "/social/line.svg", href: "https://line.me/ti/p/NVy101MC-T" },        // เช่น https://line.me/ti/p/~ไอดีไลน์
   { name: "Facebook", label: "Facebook เพจ", logo: "/social/facebook.svg", href: "https://www.facebook.com/Teerapong5558" }, // เช่น https://www.facebook.com/ชื่อเพจ
+  { name: "TikTok", label: "TikTok", logo: "/social/tiktok.svg", href: "https://www.tiktok.com/@au.service.air" },
   { name: "Messenger", label: "ทักแชท Messenger", logo: "/social/messenger.svg", href: "" }, // เช่น https://m.me/ชื่อเพจ
 ];
 
