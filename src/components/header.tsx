@@ -15,7 +15,7 @@ const navLinks = [
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   return <header className="site-header"><div className="container header-inner">
-    <Logo variant="wordmark" priority />
+    <Logo variant="emblem" priority />
     <nav className={"nav " + (menuOpen ? "nav-open" : "")} aria-label="เมนูหลัก">
       {navLinks.map((l) => <a key={l.href} href={l.href} onClick={() => setMenuOpen(false)}>{l.label}</a>)}
     </nav>
