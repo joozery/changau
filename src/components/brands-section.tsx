@@ -8,6 +8,12 @@ import { Icon } from "./icon";
 import { SALES_SERVICE, brands, salesPrices } from "./data";
 import { useService } from "./service-context";
 
+const stockPhotos = [
+  { src: "/stock/1.jpg", alt: "แอร์ AUX พร้อมส่งจากสต๊อก" },
+  { src: "/stock/2.jpg", alt: "แอร์ AUX ส่งถึงหน้างาน" },
+  { src: "/stock/3.jpg", alt: "แอร์ Eminent ในสต๊อก" },
+];
+
 export function BrandsSection() {
   const { setService } = useService();
   const [paused, setPaused] = useState(false);
@@ -32,6 +38,10 @@ export function BrandsSection() {
           </div>
         </div>
       </div>
+    </motion.div>
+    <motion.div className="stock-strip" {...reveal(0.1)}>
+      <div className="stock-head"><span className="brand-pill"><Icon name="check" size={15}/> สินค้าพร้อมส่ง</span><p>เครื่องปรับอากาศในสต๊อกจริงของร้าน มีให้เลือกทั้งแบรนด์ AUX, Eminent และอื่น ๆ</p></div>
+      <div className="stock-grid">{stockPhotos.map((p) => <figure key={p.src}><Image src={p.src} alt={p.alt} width={700} height={520} unoptimized/><figcaption>{p.alt}</figcaption></figure>)}</div>
     </motion.div>
   </div></section>;
 }

@@ -468,3 +468,14 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .service-price.multi .price-row{flex:1;align-content:center}
 .service-price .price-foot{display:flex;align-items:center;gap:6px;padding:8px 12px;border-top:1px dashed #cfe3ec;background:#ffffff59;font-size:11px;color:#6b8798}
 .service-price .price-foot svg{flex:none;color:#2f9bc4}
+
+/* สินค้าสต๊อก */
+.stock-strip{margin-top:16px;padding:16px;border-radius:14px;background:#fff;box-shadow:0 12px 30px #14476312}
+.stock-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.stock-head p{margin:0;font-size:12.5px;color:#4b6573}
+.stock-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.stock-grid figure{position:relative;margin:0;border-radius:10px;overflow:hidden;aspect-ratio:4/3;background:#e8f1f5}
+.stock-grid img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.stock-grid figure:hover img{transform:scale(1.04)}
+.stock-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:18px 10px 8px;font-size:11.5px;font-weight:600;color:#fff;background:linear-gradient(transparent,#06263ccc)}
+@media(max-width:640px){.stock-grid{grid-template-columns:repeat(3,76%);overflow-x:auto;scroll-snap-type:x mandatory}.stock-grid figure{scroll-snap-align:start}}
