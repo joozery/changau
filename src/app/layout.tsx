@@ -21,6 +21,8 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: SITE.name }],
   alternates: { canonical: "/" },
+  // รหัสยืนยันความเป็นเจ้าของเว็บกับ Google Search Console (ตั้งในตัวแปร NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION)
+  verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION } : undefined,
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
   openGraph: { type: "website", locale: "th_TH", url: "/", siteName: SITE.name, title, description },
   twitter: { card: "summary_large_image", title, description },
