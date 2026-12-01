@@ -1,3 +1,4 @@
+import { ComingSoon } from "@/components/coming-soon";
 import { BrandsSection } from "@/components/brands-section";
 import { ContactSection } from "@/components/contact-section";
 import { FaqSection } from "@/components/faq-section";
@@ -14,7 +15,11 @@ import { TopStrip } from "@/components/top-strip";
 import { TrustBand } from "@/components/trust-band";
 import { WhySection } from "@/components/why-section";
 
+/** ตั้ง SITE_LAUNCHED=true (ใน .env.local หรือบน Vercel) เมื่อพร้อมเปิดเว็บจริง — ถ้าไม่ตั้ง จะแสดงหน้า "ยังไม่พร้อมใช้งาน" */
+const SITE_LAUNCHED = process.env.SITE_LAUNCHED === "true";
+
 export default function Home() {
+  if (!SITE_LAUNCHED) return <ComingSoon />;
   return <MotionProvider><ServiceProvider><div className="site-shell">
     <TopStrip />
     <Header />
